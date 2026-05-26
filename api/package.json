@@ -1,0 +1,8 @@
+{
+  "name": "webcategory-api",
+  "version": "1.0.0",
+  "description": "Backend API for Web Category Lookup",
+  "dependencies": {
+    "@azure/msal-node": "^2.6.0"
+  }
+}
